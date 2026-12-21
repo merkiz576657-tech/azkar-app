@@ -1,0 +1,11 @@
+{
+  "name": "أذكار الصباح والمساء",
+  "short_name": "أذكار",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#FAF6F0",
+  "theme_color": "#5A7D6C",
+  "dir": "rtl",
+  "lang": "ar"
+}
